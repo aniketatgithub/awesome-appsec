@@ -1,0 +1,7 @@
+{
+    "date": "2026-12-17",
+    "free": true,
+    "name": "IDORacle",
+    "remark": "Stateful BOLA/IDOR testing for your own API with canary-confirmed findings and minimal shrunk repros for CI.",
+    "url": "https://github.com/aniketatgithub/idoracle"
+}
